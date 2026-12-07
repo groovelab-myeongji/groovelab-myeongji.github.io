@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>그루브랩 GROOVE LAB | 명지 바레 · 필라테스 · 요가</title>
+<meta name="description" content="부산 강서구 명지에 오픈 예정인 바레 · 필라테스 · 요가 스튜디오 그루브랩. 1분 설문에 참여하고 얼리버드 혜택을 가장 먼저 받아보세요.">
+<meta property="og:title" content="그루브랩 GROOVE LAB — 명지에 리듬이 생깁니다">
+<meta property="og:description" content="바레 · 필라테스 · 요가 | 1분 설문하고 얼리버드 혜택 받기">
+<meta property="og:image" content="https://s3.prod.nordy.ai/media/raw/b4b0c614-6314-4bc5-8c54-a5ef5e22ca0b.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+  :root{
+    --bg:#141516; --bg2:#1c1d1f; --line:#2c2e31; --text:#eef0ee; --mute:#9a9e9c;
+    --green:#5fbf8a; --green-d:#2f6b4c; --orange:#f26b2a;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--text);font-family:Pretendard,-apple-system,"Apple SD Gothic Neo",sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased;word-break:keep-all}
+  img{display:block;max-width:100%}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+  .eyebrow{font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--green);font-weight:600}
+  h2{font-size:clamp(26px,4.2vw,40px);line-height:1.3;font-weight:700;letter-spacing:-.02em;margin:10px 0 14px}
+  .lead{color:var(--mute);font-size:16px;max-width:560px}
+  section{padding:96px 0;position:relative}
+
+  /* 버튼 */
+  .btn{display:inline-flex;align-items:center;gap:10px;background:var(--orange);color:#fff;font-weight:700;font-size:16px;padding:17px 28px;border-radius:999px;transition:transform .2s,box-shadow .2s;box-shadow:0 8px 28px rgba(242,107,42,.28)}
+  .btn:hover{transform:translateY(-2px);box-shadow:0 12px 34px rgba(242,107,42,.4)}
+  .btn .arw{font-size:18px}
+
+  /* 상단 */
+  header{position:fixed;inset:0 0 auto 0;z-index:20;padding:18px 0;transition:background .3s}
+  header.solid{background:rgba(20,21,22,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  header .wrap{display:flex;justify-content:space-between;align-items:center}
+  .logo{font-weight:800;letter-spacing:.18em;font-size:16px}
+  .logo b{color:var(--green)}
+  header .mini{font-size:13px;font-weight:600;border:1px solid rgba(255,255,255,.3);padding:8px 16px;border-radius:999px}
+
+  /* 히어로 */
+  .hero{min-height:100svh;display:flex;align-items:flex-end;padding:0 0 88px;background:#0d0e0f url('https://s3.prod.nordy.ai/media/raw/b4b0c614-6314-4bc5-8c54-a5ef5e22ca0b.png') center right/cover no-repeat}
+  .hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,11,12,.92) 0%,rgba(10,11,12,.6) 45%,rgba(10,11,12,.1) 100%),linear-gradient(0deg,rgba(10,11,12,.95) 0%,rgba(10,11,12,0) 45%)}
+  .hero .wrap{position:relative;width:100%}
+  .hero h1{font-size:clamp(38px,7vw,72px);line-height:1.15;font-weight:800;letter-spacing:-.03em;margin:16px 0 18px}
+  .hero h1 em{font-style:normal;color:var(--green)}
+  .hero .sub{color:#cfd3d0;font-size:clamp(15px,2vw,18px);margin-bottom:34px}
+  .hero .sub span{color:var(--mute)}
+  .tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.06em;color:#0d0e0f;background:var(--green);padding:6px 12px;border-radius:4px}
+
+  /* 사선 라인 모티프 */
+  .slash{height:2px;background:linear-gradient(90deg,transparent,var(--green),transparent);opacity:.55;transform:skewY(-2deg);box-shadow:0 0 18px var(--green)}
+
+  /* 함께 만드는 시간표 */
+  .together{background:var(--bg2)}
+  .together .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+  .times{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+  .times div{border:1px solid var(--line);border-radius:12px;padding:16px 10px;text-align:center;font-size:14px;color:var(--mute);background:var(--bg)}
+  .times div b{display:block;color:var(--text);font-size:15px;margin-bottom:2px}
+  .times div.on{border-color:var(--green);color:var(--text);box-shadow:inset 0 0 0 1px var(--green)}
+  .times-note{font-size:13px;color:var(--mute);margin-top:12px;text-align:center}
+
+  /* 수업 카드 */
+  .classes .cards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:44px}
+  .card{background:var(--bg2);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+  .card .ph{aspect-ratio:4/3;overflow:hidden}
+  .card .ph img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+  .card:hover .ph img{transform:scale(1.05)}
+  .card .tx{padding:20px 20px 24px}
+  .card h3{font-size:19px;margin-bottom:6px;display:flex;align-items:center;gap:8px}
+  .card h3 small{font-size:11px;letter-spacing:.18em;color:var(--green);font-weight:600}
+  .card p{font-size:14px;color:var(--mute)}
+  .card .for{margin-top:12px;font-size:13px;color:#cfd3d0;border-top:1px solid var(--line);padding-top:12px}
+  .card.kids h3 small{color:var(--orange)}
+
+  /* 공간 */
+  .space{padding:0}
+  .space .img{height:min(78vh,720px);background:url('https://s3.prod.nordy.ai/media/raw/e4ce3f4e-d3d8-4935-be11-0c44402f8eca.png') center/cover no-repeat;position:relative}
+  .space .img::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(20,21,22,1) 0%,rgba(20,21,22,0) 40%,rgba(20,21,22,0) 70%,rgba(20,21,22,.9) 100%)}
+  .space .cap{position:absolute;left:0;right:0;bottom:56px;z-index:2}
+  .space .cap h2{margin-bottom:6px}
+
+  /* 강사 */
+  .coach .grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:56px;align-items:center}
+  .coach .photo{border-radius:18px;overflow:hidden;position:relative;border:1px solid var(--line)}
+  .coach .photo img{width:100%;filter:grayscale(1) contrast(1.08) brightness(.92)}
+  .coach .photo::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(20,21,22,.55),transparent 40%)}
+  .coach .name{font-size:34px;font-weight:800;letter-spacing:-.02em;margin:8px 0 2px}
+  .coach .role{color:var(--green);font-weight:600;margin-bottom:18px}
+  .certs{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:26px}
+  .cert{aspect-ratio:3/4;border:1px dashed #3d4044;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:12px;color:#62666a;text-align:center;padding:8px;background:var(--bg2)}
+  .cert img{width:100%;height:100%;object-fit:cover;border-radius:8px}
+
+  /* 얼리버드 */
+  .early{background:var(--bg2);overflow:hidden}
+  .early .box{border:1px solid var(--line);border-radius:24px;padding:56px 40px;text-align:center;position:relative;background:radial-gradient(ellipse at 50% 0%,rgba(95,191,138,.16),transparent 60%),var(--bg)}
+  .perks{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:34px auto 38px;max-width:780px}
+  .perk{border:1px solid var(--line);border-radius:14px;padding:22px 16px;background:var(--bg2)}
+  .perk b{display:block;font-size:17px;margin-bottom:4px}
+  .perk span{font-size:13px;color:var(--mute)}
+  .perk .n{font-size:12px;color:var(--green);letter-spacing:.2em;font-weight:700;margin-bottom:8px;display:block}
+  .early .fine{font-size:13px;color:var(--mute);margin-top:16px}
+
+  /* 위치 · 푸터 */
+  .loc{padding:72px 0 120px;text-align:center}
+  .loc .where{font-size:22px;font-weight:700;margin:8px 0 6px}
+  .loc p{color:var(--mute);font-size:14px}
+  .loc .links{margin-top:22px;display:flex;gap:10px;justify-content:center}
+  .loc .links a{border:1px solid var(--line);padding:10px 18px;border-radius:999px;font-size:14px}
+  footer{border-top:1px solid var(--line);padding:26px 0 100px;font-size:12px;color:#6b6f72;text-align:center}
+
+  /* 모바일 고정 버튼 */
+  .sticky{position:fixed;left:14px;right:14px;bottom:14px;z-index:30;display:none;transform:translateY(140%);transition:transform .35s ease}
+  .sticky.show{transform:none}
+  .sticky a{display:block;text-align:center;background:var(--orange);color:#fff;font-weight:700;padding:16px;border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+
+  /* 등장 효과: 간접조명이 켜지듯 */
+  .reveal{opacity:0;transform:translateY(24px);transition:opacity .9s ease,transform .9s ease,filter .9s ease;filter:brightness(.4)}
+  .reveal.in{opacity:1;transform:none;filter:none}
+
+  @media (max-width:900px){
+    section{padding:72px 0}
+    .together .grid,.coach .grid{grid-template-columns:1fr;gap:32px}
+    .classes .cards{grid-template-columns:1fr 1fr}
+    .perks{grid-template-columns:1fr}
+    .hero{background-position:70% center;padding-bottom:64px}
+    .hero::before{background:linear-gradient(0deg,rgba(10,11,12,.97) 5%,rgba(10,11,12,.55) 55%,rgba(10,11,12,.25) 100%)}
+    .sticky{display:block}
+    header .mini{display:none}
+    .early .box{padding:44px 20px}
+  }
+  @media (max-width:520px){
+    .classes .cards{grid-template-columns:1fr}
+    .certs{grid-template-columns:repeat(4,1fr);gap:6px}
+  }
+</style>
+</head>
+<body>
+
+<header id="top">
+  <div class="wrap">
+    <div class="logo">GROOVE <b>LAB</b></div>
+    <a class="mini js-survey" href="#early">1분 설문 참여</a>
+  </div>
+</header>
+
+<!-- 1. 첫 화면 -->
+<section class="hero">
+  <div class="wrap">
+    <span class="tag">2027년 초 OPEN 예정</span>
+    <h1>명지에<br><em>리듬</em>이 생깁니다</h1>
+    <p class="sub">바레 · 필라테스 · 요가 <span>| 부산 강서구 명지</span></p>
+    <a class="btn js-survey" href="#early">1분 설문하고 얼리버드 혜택 받기 <span class="arw">→</span></a>
+  </div>
+</section>
+
+<div class="slash"></div>
+
+<!-- 2. 함께 만드는 시간표 -->
+<section class="together">
+  <div class="wrap grid">
+    <div class="reveal">
+      <p class="eyebrow">Find your groove</p>
+      <h2>언제 운동하고 싶으세요?<br>여러분의 답으로 시간표를 짭니다</h2>
+      <p class="lead">운동, 몇 번 하다 지루해서 그만두셨나요? 그루브랩은 음악과 조명으로 다시 하고 싶어지는 운동을 만듭니다. 오픈 전, 명지 이웃분들께 먼저 묻고 시작할게요.</p>
+    </div>
+    <div class="reveal">
+      <div class="times">
+        <div><b>오전</b>6–9시</div>
+        <div class="on"><b>오전</b>9–12시</div>
+        <div><b>점심</b>12–14시</div>
+        <div><b>오후</b>14–18시</div>
+        <div class="on"><b>저녁</b>18–20시</div>
+        <div><b>밤</b>20–22시</div>
+      </div>
+      <p class="times-note">당신이 고른 시간이 그루브랩의 시간표가 됩니다</p>
+    </div>
+  </div>
+</section>
+
+<!-- 3. 수업 소개 -->
+<section class="classes">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="eyebrow">Classes</p>
+      <h2>네 가지 리듬, 하나의 공간</h2>
+      <p class="lead">흔한 원목과 베이지 대신, 그레이와 블랙 그리고 간접조명. 수업마다 다른 분위기로 몸을 깨웁니다.</p>
+    </div>
+    <div class="cards">
+      <article class="card reveal">
+        <div class="ph"><img src="https://s3.prod.nordy.ai/media/raw/1cccbcca-d355-49bb-bfe9-ae0326b81dc3.png" alt="간접조명 아래 바레 수업" loading="lazy"></div>
+        <div class="tx">
+          <h3>바레 <small>BARRE</small></h3>
+          <p>조명이 낮아지면 시작되는 수업. 음악 박자에 맞춰 발레 동작으로 전신을 움직여요.</p>
+          <p class="for">지루하지 않은 운동을 찾는 분, 처음이어도 괜찮아요</p>
+        </div>
+      </article>
+      <article class="card reveal">
+        <div class="ph"><img src="https://s3.prod.nordy.ai/media/raw/b13b0fad-f126-4f1b-b0e6-06f0c2ccab87.png" alt="리포머 필라테스 수업" loading="lazy"></div>
+        <div class="tx">
+          <h3>필라테스 <small>PILATES</small></h3>
+          <p>기구를 활용해 코어를 단단하게, 체형은 바르게 잡아주는 성인 수업이에요.</p>
+          <p class="for">체형 교정, 출산 후 회복, 코어 근력이 필요한 분</p>
+        </div>
+      </article>
+      <article class="card kids reveal">
+        <div class="ph"><img src="https://s3.prod.nordy.ai/media/raw/487d73e4-a73a-4b82-b30b-4208c3932b87.png" alt="키즈 필라테스 수업" loading="lazy"></div>
+        <div class="tx">
+          <h3>키즈 필라테스 <small>KIDS</small></h3>
+          <p>성장기 아이의 바른 자세와 균형 감각을 놀이처럼 즐겁게 길러요.</p>
+          <p class="for">거북목·자세가 걱정되는 초등 자녀를 둔 부모님</p>
+        </div>
+      </article>
+      <article class="card reveal">
+        <div class="ph"><img src="https://s3.prod.nordy.ai/media/raw/70f592ea-404a-4493-92f9-4e1a1fab1326.png" alt="모던 플로우 요가 수업" loading="lazy"></div>
+        <div class="tx">
+          <h3>요가 <small>YOGA</small></h3>
+          <p>호흡과 동작을 이어가는 모던 플로우 요가. 정적이기보다 리드미컬해요.</p>
+          <p class="for">유연성과 마음의 여유를 함께 찾고 싶은 분</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 4. 공간 -->
+<section class="space">
+  <div class="img"></div>
+  <div class="cap">
+    <div class="wrap reveal">
+      <p class="eyebrow">Space</p>
+      <h2>조명이 낮아지면,<br>몸이 깨어납니다</h2>
+      <p class="lead">현무암 석재 벽과 사선으로 흐르는 빛. 명지에 없던 운동 공간을 준비하고 있어요.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 5. 대표 강사 -->
+<section class="coach">
+  <div class="wrap grid">
+    <div class="photo reveal"><img src="instructor-hong.jpg" alt="그루브랩 대표강사 홍현주"></div>
+    <div class="reveal">
+      <p class="eyebrow">Head Coach</p>
+      <p class="name">홍현주</p>
+      <p class="role">그루브랩 대표강사 · 필라테스 / 바레</p>
+      <p class="lead">한 동작 한 동작, 리듬 안에서 몸이 바뀌는 경험을 함께 만들어 갈게요.</p>
+      <div class="certs">
+        <!-- 자격증 이미지를 받으면 아래 칸을 <div class="cert"><img src="images/cert-1.jpg" alt="자격증"></div> 형태로 바꾸면 됩니다 -->
+        <div class="cert">자격증<br>1</div>
+        <div class="cert">자격증<br>2</div>
+        <div class="cert">자격증<br>3</div>
+        <div class="cert">자격증<br>4</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 6. 얼리버드 -->
+<section class="early" id="early">
+  <div class="wrap">
+    <div class="box reveal">
+      <p class="eyebrow">Early Bird</p>
+      <h2>설문 참여자에게<br>오픈 소식을 가장 먼저 보내드려요</h2>
+      <p class="lead" style="margin:0 auto">1분이면 끝나요. 원하는 수업과 시간대를 알려주시고, 원하시면 얼리버드 명단에 이름을 남겨주세요.</p>
+      <div class="perks">
+        <div class="perk"><span class="n">01</span><b>오픈 특가</b><span>사전 등록자 한정 혜택</span></div>
+        <div class="perk"><span class="n">02</span><b>무료 체험 1회</b><span>처음이어도 부담 없이</span></div>
+        <div class="perk"><span class="n">03</span><b>선착순 50명</b><span>얼리버드 명단 등록 순</span></div>
+      </div>
+      <a class="btn js-survey" href="#early">1분 설문 참여하기 <span class="arw">→</span></a>
+      <p class="fine">이름·연락처는 얼리버드 신청 시에만 받으며, 오픈 안내 목적으로만 사용합니다.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 위치 -->
+<section class="loc">
+  <div class="wrap reveal">
+    <p class="eyebrow">Location</p>
+    <p class="where">부산 강서구 명지동</p>
+    <p>정확한 위치와 오픈일은 얼리버드 명단에 먼저 안내드려요.</p>
+    <div class="links">
+      <a class="js-insta" href="#" target="_blank" rel="noopener">Instagram</a>
+      <a class="js-survey" href="#early">설문 참여</a>
+    </div>
+  </div>
+</section>
+
+<footer>© 2026 GROOVE LAB · 그루브랩</footer>
+
+<div class="sticky"><a class="js-survey" href="#early">1분 설문하고 얼리버드 혜택 받기</a></div>
+
+<script>
+  // ▼ 여기만 바꾸면 됩니다 ▼
+  const SURVEY_URL = "";      // 구글 폼 링크를 따옴표 안에 붙여넣기 (예: "https://forms.gle/xxxx")
+  const INSTAGRAM_URL = "";   // 인스타그램 주소 (예: "https://instagram.com/groovelab.myeongji")
+
+  if (SURVEY_URL) document.querySelectorAll('.js-survey').forEach(a => { a.href = SURVEY_URL; a.target = "_blank"; a.rel = "noopener"; });
+  if (INSTAGRAM_URL) document.querySelectorAll('.js-insta').forEach(a => a.href = INSTAGRAM_URL);
+  else document.querySelectorAll('.js-insta').forEach(a => a.style.display = 'none');
+
+  const header = document.querySelector('header');
+  const sticky = document.querySelector('.sticky');
+  const early = document.getElementById('early');
+  const onScroll = () => {
+    header.classList.toggle('solid', window.scrollY > 40);
+    const pastHero = window.scrollY > window.innerHeight * 0.75;
+    const r = early.getBoundingClientRect();
+    const atEarly = r.top < window.innerHeight && r.bottom > 0;
+    sticky.classList.toggle('show', pastHero && !atEarly);
+  };
+  window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
+
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), {threshold:.15});
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>
+</body>
+</html>
