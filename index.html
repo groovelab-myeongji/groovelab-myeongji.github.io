@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>그루브랩 GROOVE LAB | 명지 바레 · 필라테스 · 요가</title>
 <meta name="description" content="부산 강서구 명지에 오픈 예정인 바레 · 필라테스 · 요가 스튜디오 그루브랩. 1분 설문에 참여하고 얼리버드 혜택을 가장 먼저 받아보세요.">
-<meta property="og:title" content="그루브랩 GROOVE LAB — 명지에 리듬이 생깁니다">
-<meta property="og:description" content="바레 · 필라테스 · 요가 | 1분 설문하고 얼리버드 혜택 받기">
+<meta property="og:title" content="그루브랩 GROOVE LAB — 나만의 리듬을 찾으세요">
+<meta property="og:description" content="여러 가지 움직임을 경험하는 바레 · 필라테스 · 요가 | 1분 설문하고 얼리버드 혜택 받기">
 <meta property="og:image" content="https://groovelab-myeongji.github.io/img-hero.jpg">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
 <style>
@@ -45,6 +45,9 @@
   .hero .wrap{position:relative;width:100%}
   .hero h1{font-size:clamp(38px,7vw,72px);line-height:1.15;font-weight:800;letter-spacing:-.03em;margin:16px 0 18px}
   .hero h1 em{font-style:normal;color:var(--green)}
+  .hero .slogan{font-size:clamp(16px,2.4vw,24px);font-weight:600;letter-spacing:.01em;color:#eef0ee;margin-top:20px}
+  .hero .slogan em{font-style:normal;color:var(--green)}
+  .hero .slogan + h1{margin-top:8px;font-size:clamp(33px,6.2vw,66px)}
   .hero .sub{color:#cfd3d0;font-size:clamp(15px,2vw,18px);margin-bottom:34px}
   .hero .sub span{color:var(--mute)}
   .tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.06em;color:#0d0e0f;background:var(--green);padding:6px 12px;border-radius:4px}
@@ -55,8 +58,8 @@
   /* 함께 만드는 시간표 */
   .together{background:var(--bg2)}
   .together .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
-  .times{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
-  .times div{border:1px solid var(--line);border-radius:12px;padding:16px 10px;text-align:center;font-size:14px;color:var(--mute);background:var(--bg)}
+  .times{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+  .times div{border:1px solid var(--line);border-radius:12px;padding:12px 6px;text-align:center;font-size:12px;color:var(--mute);background:var(--bg)}
   .times div b{display:block;color:var(--text);font-size:15px;margin-bottom:2px}
   .times div.on{border-color:var(--green);color:var(--text);box-shadow:inset 0 0 0 1px var(--green)}
   .times-note{font-size:13px;color:var(--mute);margin-top:12px;text-align:center}
@@ -78,7 +81,7 @@
   }
 
   /* 수업 카드 */
-  .classes .cards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:44px}
+  .classes .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:44px}
   .card{background:var(--bg2);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
   .card .ph{aspect-ratio:4/3;overflow:hidden}
   .card .ph img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
@@ -137,7 +140,7 @@
   @media (max-width:900px){
     section{padding:72px 0}
     .together .grid,.coach .grid{grid-template-columns:1fr;gap:32px}
-    .classes .cards{grid-template-columns:1fr 1fr}
+    .classes .cards{grid-template-columns:1fr}
     .perks{grid-template-columns:1fr}
     .hero{background-position:70% center;padding-bottom:64px}
     .hero::before{background:linear-gradient(0deg,rgba(10,11,12,.97) 5%,rgba(10,11,12,.55) 55%,rgba(10,11,12,.25) 100%)}
@@ -164,7 +167,8 @@
 <section class="hero">
   <div class="wrap">
     <span class="tag">2027년 초 OPEN 예정</span>
-    <h1>명지에<br><em>리듬</em>이 생깁니다</h1>
+    <p class="slogan">Vary your move, <em>Find your groove</em></p>
+    <h1>다양하게 움직이고,<br>나만의 <em>리듬</em>을 찾으세요</h1>
     <p class="sub">바레 · 필라테스 · 요가 <span>| 부산 강서구 명지</span></p>
     <a class="btn js-survey" href="#early">1분 설문하고 얼리버드 혜택 받기 <span class="arw">→</span></a>
   </div>
@@ -176,32 +180,42 @@
 <section class="together">
   <div class="wrap grid">
     <div class="reveal">
-      <p class="eyebrow">Find your groove</p>
+      <p class="eyebrow">Your time</p>
       <h2>언제 운동하고 싶으세요?<br>여러분의 답으로 시간표를 짭니다</h2>
-      <p class="lead">운동, 몇 번 하다 지루해서 그만두셨나요? 그루브랩은 음악과 조명으로 다시 하고 싶어지는 운동을 만듭니다. 오픈 전, 명지 이웃분들께 먼저 묻고 시작할게요.</p>
+      <p class="lead">바레, 필라테스, 요가까지 여러 가지 움직임을 경험해 보세요. 그 속에서 내 몸에 맞는 리듬을 찾게 될 거예요. 오픈 전, 명지 이웃분들께 먼저 묻고 시작할게요.</p>
     </div>
     <div class="reveal">
       <div class="times">
-        <div><b>오전</b>6–9시</div>
-        <div class="on"><b>오전</b>9–12시</div>
-        <div><b>점심</b>12–14시</div>
-        <div><b>오후</b>14–18시</div>
-        <div class="on"><b>저녁</b>18–20시</div>
-        <div><b>밤</b>20–22시</div>
+        <div><b>6시</b>오전</div>
+        <div><b>7시</b>오전</div>
+        <div><b>8시</b>오전</div>
+        <div><b>9시</b>오전</div>
+        <div><b>10시</b>오전</div>
+        <div><b>11시</b>오전</div>
+        <div><b>12시</b>낮</div>
+        <div><b>1시</b>오후</div>
+        <div><b>2시</b>오후</div>
+        <div><b>3시</b>오후</div>
+        <div><b>4시</b>오후</div>
+        <div><b>5시</b>오후</div>
+        <div><b>6시</b>오후</div>
+        <div><b>7시</b>오후</div>
+        <div><b>8시</b>오후</div>
+        <div><b>9시</b>오후</div>
       </div>
-      <p class="times-note">당신이 고른 시간이 그루브랩의 시간표가 됩니다</p>
+      <p class="times-note">설문에서 1시간 단위로 고를 수 있어요. 고른 시간이 그루브랩의 시간표가 됩니다</p>
     </div>
   </div>
 </section>
 
-<!-- 2-1. 요가 Flow 장면 -->
+<!-- 2-1. 요가 장면 -->
 <section class="group">
   <img class="bg" src="yoga-flow.jpg" alt="그루브랩 스튜디오에서 함께 요가 후굴 자세를 하는 회원들" loading="lazy">
   <div class="wrap reveal">
-    <p class="eyebrow">Flow</p>
-    <h2>어제는 못 했던 동작,<br>리듬을 따라 오늘 완성합니다</h2>
-    <p class="lead">음악과 호흡에 집중하다 보면 몸이 조금씩 열려요. 처음엔 어려운 동작도 단계별로 차근차근 함께 만들어 가요.</p>
-    <div class="chips"><span>처음이어도 OK</span><span>단계별 동작 가이드</span><span>음악과 함께하는 수업</span></div>
+    <p class="eyebrow">Yoga</p>
+    <h2>숨을 고르고,<br>나에게 집중하는 시간</h2>
+    <p class="lead">깊은 호흡으로 긴장을 내려놓고 몸과 마음을 함께 돌봐요. 동작을 잘하는 것보다, 고요함 속에서 나를 들여다보는 것이 먼저예요.</p>
+    <div class="chips"><span>릴렉스</span><span>호흡과 명상</span><span>정신 수양</span></div>
   </div>
 </section>
 
@@ -210,15 +224,15 @@
   <div class="wrap">
     <div class="reveal">
       <p class="eyebrow">Classes</p>
-      <h2>네 가지 리듬, 하나의 공간</h2>
-      <p class="lead">흔한 원목과 베이지 대신, 그레이와 블랙 그리고 간접조명. 수업마다 다른 분위기로 몸을 깨웁니다.</p>
+      <h2>세 가지 움직임, 하나의 공간</h2>
+      <p class="lead">서로 다른 움직임을 경험하고, 그 속에서 나만의 리듬을 찾아보세요.</p>
     </div>
     <div class="cards">
       <article class="card reveal">
-        <div class="ph"><img src="img-barre.jpg" alt="간접조명 아래 바레 수업" loading="lazy"></div>
+        <div class="ph"><img src="img-barre.jpg" alt="바를 잡고 하는 바레 수업" loading="lazy"></div>
         <div class="tx">
           <h3>바레 <small>BARRE</small></h3>
-          <p>낮은 조명 아래 리드미컬한 수업. 음악 박자에 맞춰 발레 동작으로 전신을 움직여요.</p>
+          <p>발레 바를 잡고 작은 동작을 섬세하게 반복하며 전신의 근력과 균형을 길러요.</p>
           <p class="for">지루하지 않은 운동을 찾는 분, 처음이어도 괜찮아요</p>
         </div>
       </article>
@@ -226,24 +240,16 @@
         <div class="ph"><img src="https://s3.prod.nordy.ai/media/raw/b13b0fad-f126-4f1b-b0e6-06f0c2ccab87.png" alt="리포머 필라테스 수업" loading="lazy"></div>
         <div class="tx">
           <h3>필라테스 <small>PILATES</small></h3>
-          <p>기구를 활용해 코어를 단단하게, 체형은 바르게 잡아주는 성인 수업이에요.</p>
+          <p>기구를 활용해 코어를 단단하게, 체형은 바르게 잡아주는 수업이에요.</p>
           <p class="for">체형 교정, 출산 후 회복, 코어 근력이 필요한 분</p>
         </div>
       </article>
-      <article class="card kids reveal">
-        <div class="ph"><img src="https://s3.prod.nordy.ai/media/raw/487d73e4-a73a-4b82-b30b-4208c3932b87.png" alt="키즈 필라테스 수업" loading="lazy"></div>
-        <div class="tx">
-          <h3>키즈 필라테스 <small>KIDS</small></h3>
-          <p>성장기 아이의 바른 자세와 균형 감각을 놀이처럼 즐겁게 길러요.</p>
-          <p class="for">거북목·자세가 걱정되는 초등 자녀를 둔 부모님</p>
-        </div>
-      </article>
       <article class="card reveal">
-        <div class="ph"><img src="img-yoga.jpg" alt="모던 플로우 요가 수업" loading="lazy"></div>
+        <div class="ph"><img src="img-yoga.jpg" alt="요가 수업" loading="lazy"></div>
         <div class="tx">
           <h3>요가 <small>YOGA</small></h3>
-          <p>호흡과 동작을 이어가는 모던 플로우 요가. 정적이기보다 리드미컬해요.</p>
-          <p class="for">유연성과 마음의 여유를 함께 찾고 싶은 분</p>
+          <p>깊은 호흡과 명상으로 몸의 긴장을 풀고, 마음을 고요하게 가다듬는 수업이에요.</p>
+          <p class="for">온전한 쉼과 마음의 안정이 필요한 분</p>
         </div>
       </article>
     </div>
@@ -256,7 +262,7 @@
   <div class="cap">
     <div class="wrap reveal">
       <p class="eyebrow">Space</p>
-      <h2>명지에<br>그루브를 켭니다</h2>
+      <h2>명지에서 찾는<br>나만의 그루브</h2>
       <p class="lead">명지에 없던 에너지틱한 운동 공간, 곧 열려요.</p>
     </div>
   </div>
@@ -270,7 +276,7 @@
       <p class="eyebrow">Director</p>
       <p class="name">홍현주</p>
       <p class="role">그루브랩 대표원장 · 필라테스 / 바레</p>
-      <p class="lead">한 동작 한 동작, 리듬 안에서 몸이 바뀌는 경험을 함께 만들어 갈게요.</p>
+      <p class="lead">몸에 대한 깊은 이해, 열정도 깊게, 레슨은 진심으로.<br>회원님 몸 변화의 순간에 함께 하겠습니다.</p>
       <!-- 자격증 사진이 준비되면 여기에 넣기: <div class="certs"><div class="cert"><img src="cert-1.jpg" alt="자격증"></div> ... </div> -->
     </div>
   </div>
@@ -314,7 +320,7 @@
 <script>
   // ▼ 여기만 바꾸면 됩니다 ▼
   const SURVEY_URL = "https://forms.gle/e1sUbJdNwFZwFpHo8";      // 구글 폼 링크를 따옴표 안에 붙여넣기 (예: "https://forms.gle/xxxx")
-  const INSTAGRAM_URL = "https://www.instagram.com/groove_lab.mg";
+  const INSTAGRAM_URL = "https://www.instagram.com/groove_lab.mj";
 
   if (SURVEY_URL) document.querySelectorAll('.js-survey').forEach(a => { a.href = SURVEY_URL; a.target = "_blank"; a.rel = "noopener"; });
   if (INSTAGRAM_URL) document.querySelectorAll('.js-insta').forEach(a => a.href = INSTAGRAM_URL);
